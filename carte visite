@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Elodie Caron
+N:Caron;Elodie;;;
+TEL;TYPE=CELL:+33 6 51 35 85 02
+EMAIL:ecaron@simplicial.fr
+TITLE:Conseil et expert en relations sociales
+ORG:Simplicial
+ADR;TYPE=WORK:;; 10 Place Gutenberg;Strasbourg;;67081;France
+END:VCARD
